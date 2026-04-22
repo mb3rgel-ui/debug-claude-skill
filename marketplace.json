@@ -1,0 +1,26 @@
+{
+  "name": "Debug",
+  "description": "Forensic Engineering Agent for Claude Code. No guessing. Only evidence. Six-step debugging loop: Reproduce → Isolate → Hypothesize → Test → Fix → Verify.",
+  "author": "mb3rgel-ui",
+  "version": "1.0.0",
+  "category": "engineering",
+  "skills": [
+    {
+      "name": "debug-session",
+      "path": "skills/debug-session/SKILL.md",
+      "description": "Full 6-step forensic debugging loop. Enforce Reproduce → Isolate → Hypothesize → Test → Fix → Verify on every bug. No step can be skipped."
+    },
+    {
+      "name": "error-analyzer",
+      "path": "skills/error-analyzer/SKILL.md",
+      "description": "Parse any stack trace into a structured evidence report: error type, origin point, call chain, category, and evidence summary."
+    },
+    {
+      "name": "fix-validator",
+      "path": "skills/fix-validator/SKILL.md",
+      "description": "Verify a fix with targeted test and full suite before closing the bug. Updates bug log with result."
+    }
+  ],
+  "repository": "https://github.com/mb3rgel-ui/debug-claude-skill",
+  "topics": ["skillsmp", "claude-code", "claude-skills", "ai-agent", "debugging"]
+}
